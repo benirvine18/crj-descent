@@ -1,13 +1,13 @@
 {
-  "manifest_bytes": 196100,
-  "stars_json_bytes": 3273049,
-  "stars_gz_bytes": 423414,
-  "airport_files": 494,
-  "airport_bytes_total": 3299013,
+  "manifest_bytes": 197388,
+  "stars_json_bytes": 3287723,
+  "stars_gz_bytes": 425472,
+  "airport_files": 493,
+  "airport_bytes_total": 3313634,
   "largest_airport": "KDEN",
   "largest_airport_bytes": 66550,
-  "cycle": "2612",
-  "cycle_file": "261126",
-  "effective": "2026-11-26",
-  "expires": "2026-12-24"
+  "cycle": "2613",
+  "cycle_file": "261224",
+  "effective": "2026-12-24",
+  "expires": "2027-01-21"
 }
